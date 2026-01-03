@@ -1,0 +1,38 @@
+[
+    {
+        "title": "Enterprise RAG Chatbot Microservice",
+        "description": "Production-ready Retrieval-Augmented Generation (RAG) chatbot microservice built with FastAPI for enterprise workloads.",
+        "technologies": "Python, FastAPI, LangChain, Vector DBs",
+        "github": "https://github.com/aadhil96/enterprice-rag-chatbot-microservice"
+    },
+    {
+        "title": "Enterprise Legal Research Agent Chatbot",
+        "description": "AI-powered legal research agent chatbot built with Next.js frontend and LangGraph/FastAPI microservice backend.",
+        "technologies": "Next.js, LangGraph, FastAPI, LLMs",
+        "github": "https://github.com/aadhil96/enterprice-legal-research-agent-chatbot"
+    },
+    {
+        "title": "Adversarial Training in One-Shot Models",
+        "description": "Research on adversarial training techniques to advance one-shot learning for Tamil handwritten text classification.",
+        "technologies": "PyTorch/TensorFlow, Jupyter",
+        "github": "https://github.com/aadhil96/Adversarial-Training-Techniques-in-Deep-One-shot-Models-A-Case-Study-on-Advancing-Tamil-Handwritten"
+    },
+    {
+        "title": "MLOps ETL Network Project",
+        "description": "End-to-end MLOps pipeline for ML model deployment using FastAPI, Docker, MLFlow, GitHub Actions, and AWS.",
+        "technologies": "Python, FastAPI, Docker, MLflow, AWS",
+        "github": "https://github.com/aadhil96/MLops-ETL-Network-Project"
+    },
+    {
+        "title": "RAG Personalized Recommendation System",
+        "description": "Integration of LLMs and RAG for personalized recommendation systems using Gemma-2b.",
+        "technologies": "LLMs, RAG, Jupyter",
+        "github": "https://github.com/aadhil96/RAG-Personalized-Recommendation-System-Gemma-2b"
+    },
+    {
+        "title": "Sales Data Azure ETL Pipeline",
+        "description": "Scalable data pipeline using Azure Data Factory and Databricks for preprocessing and analytics.",
+        "technologies": "Azure, Databricks, Jupyter",
+        "github": "https://github.com/aadhil96/Sales_Data_Azure_ETL_Data_Engineering_Pipeline"
+    }
+]
