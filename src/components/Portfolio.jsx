@@ -10,14 +10,11 @@ const Portfolio = () => {
                 <h3 className="text-sm font-semibold tracking-wider text-teal-600 uppercase mb-3">My Work</h3>
                 <h2 className="text-3xl font-bold text-gray-900 mb-12">Featured Projects</h2>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div className="flex flex-col gap-0">
                     {projects.map((project) => (
                         <ProjectCard
                             key={project.title}
-                            title={project.title}
-                            description={project.description}
-                            technologies={project.technologies}
-                            githubUrl={project.github}
+                            project={project}
                         />
                     ))}
                 </div>
